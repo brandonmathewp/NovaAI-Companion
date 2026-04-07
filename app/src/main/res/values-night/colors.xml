@@ -1,4 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
+    <color name="colorPrimary">#BB86FC</color>
+    <color name="colorPrimaryDark">#6200EE</color>
+    <color name="colorAccent">#03DAC5</color>
+    <color name="colorSurface">#1E1E1E</color>
+    <color name="colorBackground">#121212</color>
+    <color name="bubble_user_bg">#BB86FC</color>
+    <color name="bubble_user_text">#000000</color>
+    <color name="bubble_assistant_bg">#2C2C2C</color>
+    <color name="bubble_assistant_text">#E0E0E0</color>
 </resources>
