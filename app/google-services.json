@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "257523303542",
+    "project_id": "novaai-companion-image-gen",
+    "storage_bucket": "novaai-companion-image-gen.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:257523303542:android:1ffa8fb385bf425e800b57",
+        "android_client_info": {
+          "package_name": "com.nova.ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4eYqMQz9BMraa6zy_sbzwEZnUuqHWG-w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
